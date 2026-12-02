@@ -16,7 +16,7 @@
 --- @field MaxBuild number|nil # Deprecated - Last Interface build number that is considered compatible
 --- @field VersionRanges BlizzMoveAPI_Range[]|nil # Deprecated - Interface version ranges, can be combined with MinVersion and MaxVersion
 --- @field BuildRanges BlizzMoveAPI_Range[]|nil # Deprecated - Interface build number ranges, can be combined with MinBuild and MaxBuild
---- @field Versions table<BlizzMoveAPI_Versions, BlizzMoveAPI_Range|true> # Specify the compatible expansions / flavors, optionally with a Min/Max interface version range - the ranges are only considered if the specified Version is loaded. Overrides all other version / build options.
+--- @field Versions table<BlizzMoveAPI_Versions, BlizzMoveAPI_Range|true>|nil # Specify the compatible expansions / flavors, optionally with a Min/Max interface version range - the ranges are only considered if the specified Version is loaded. Overrides all other version / build options.
 --- @field SilenceCompatabilityWarnings boolean|nil # Suppress warnings caused by compatibility checks against Interface version and build number
 --- @field IgnoreMouse boolean|nil # Ignore all mouse events, same as setting both IgnoreMouseWheel and NonDraggable to true
 --- @field IgnoreMouseWheel boolean|nil # Ignore mouse wheel events
@@ -87,4 +87,4 @@
 --- @field mutedCompatWarnings table<string, string|number> # [addonName] = dateWhenMuted|timestampWhenMuted
 
 --- @alias BlizzMove_SavePosStrategy "session"|"permanent"|"off"
---- @alias BlizzMove_SaveScaleStrategy "session"|"permanent"|
+--- @alias BlizzMove_SaveScaleStrategy "session"|"permanent"
